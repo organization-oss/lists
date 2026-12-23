@@ -1,0 +1,18 @@
+{
+  "rank": "1.4",
+  "title": "Add recent unlocks and next-up queue",
+  "context": "The dashboard should highlight recent completions and next items.",
+  "limits": {
+    "max_commits": 5,
+    "max_file_changes": 4
+  },
+  "spec": {
+    "summary": "Add recent and next-up views.",
+    "expected_outcome": "A visitor can see what was finished recently and what comes next.",
+    "acceptance_criteria": [
+      "Recent items sort by completed_at",
+      "next-up uses backlog/in-progress ordering"
+    ]
+  },
+  "attempts": []
+}

@@ -1,0 +1,18 @@
+{
+  "rank": "1.3",
+  "title": "Compute achievement milestones",
+  "context": "Milestones should derive from list data instead of manual badges.",
+  "limits": {
+    "max_commits": 5,
+    "max_file_changes": 4
+  },
+  "spec": {
+    "summary": "Add computed counters for completions and streaks.",
+    "expected_outcome": "The dashboard shows achievements derived from the dataset.",
+    "acceptance_criteria": [
+      "Counters are computed at build/render time",
+      "changing data changes milestones"
+    ]
+  },
+  "attempts": []
+}

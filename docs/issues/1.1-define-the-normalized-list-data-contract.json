@@ -1,0 +1,18 @@
+{
+  "rank": "1.1",
+  "title": "Define the normalized list data contract",
+  "context": "The dashboard needs one schema for lists across games, music, books, and life.",
+  "limits": {
+    "max_commits": 5,
+    "max_file_changes": 4
+  },
+  "spec": {
+    "summary": "Define the list item schema and sample dataset.",
+    "expected_outcome": "Every list domain uses the same normalized fields.",
+    "acceptance_criteria": [
+      "Schema documents id, domain, title, status, tier/score, completed_at, evidence",
+      "sample data validates"
+    ]
+  },
+  "attempts": []
+}

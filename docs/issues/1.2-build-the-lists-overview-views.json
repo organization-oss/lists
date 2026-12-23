@@ -1,0 +1,19 @@
+{
+  "rank": "1.2",
+  "title": "Build the lists overview views",
+  "context": "The dashboard should show lists by domain and status.",
+  "limits": {
+    "max_commits": 5,
+    "max_file_changes": 4
+  },
+  "spec": {
+    "summary": "Render filterable lists from the newest local data file.",
+    "expected_outcome": "A visitor can browse completed, in-progress, backlog, and dropped items.",
+    "acceptance_criteria": [
+      "Views filter by domain and status",
+      "counts come from the data",
+      "no backend call"
+    ]
+  },
+  "attempts": []
+}
