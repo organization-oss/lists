@@ -180,6 +180,11 @@
         "allow_extensions": [
           ".json"
         ]
+      },
+      "tests/": {
+        "allow_extensions": [
+          ".py"
+        ]
       }
     },
     "forbid": [
