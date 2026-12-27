@@ -132,7 +132,7 @@ function renderTasks() {
       return `<article class="task-card"><h3>${esc(t.title)}</h3><div class="task-meta"><span class="pill">${esc(cadenceLabel(t))}</span><span class="pill">priority ${esc(t.priority ?? '—')}</span>${(t.labels || []).map((l) => `<span class="pill">${esc(l)}</span>`).join('')}</div><p>${esc(t.summary || '')}</p>${t.done_when ? `<details><summary>Done when</summary><pre>${esc(t.done_when)}</pre></details>` : ''}${steps}</article>`;
     }).join('') || '<div class="empty">No tasks.</div>';
   };
-  app.innerHTML = `<h1>Tasks</h1><div class="notice">Routine board. Last-done tracking and “due next 7 days” will use <code>database-api</code> later.</div><div class="controls">${[['all', 'All'], ['frequent', 'Daily / frequent'], ['weekly', 'Weekly'], ['monthly', 'Monthly'], ['quarterly', 'Quarterly']].map(([k, l]) => `<button data-cadence="${k}" class="${k === active ? 'active' : ''}">${l}</button>`).join('')}<span id="task-count" class="count"></span></div><div id="task-grid" class="task-grid"></div>`;
+  app.innerHTML = `<h1>Tasks</h1><div class="notice">Routine board. Last-done tracking and “due next 7 days” will use <code>api</code> later.</div><div class="controls">${[['all', 'All'], ['frequent', 'Daily / frequent'], ['weekly', 'Weekly'], ['monthly', 'Monthly'], ['quarterly', 'Quarterly']].map(([k, l]) => `<button data-cadence="${k}" class="${k === active ? 'active' : ''}">${l}</button>`).join('')}<span id="task-count" class="count"></span></div><div id="task-grid" class="task-grid"></div>`;
   app.querySelectorAll('[data-cadence]').forEach((b) => b.addEventListener('click', () => { active = b.dataset.cadence; app.querySelectorAll('[data-cadence]').forEach((x) => x.classList.toggle('active', x === b)); draw(); }));
   draw();
 }
