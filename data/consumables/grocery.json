@@ -1,0 +1,14 @@
+[
+  { "name": "Banana", "section": "fruits" },
+  { "name": "Lime", "section": "fruits" },
+  { "name": "Chicken breast", "section": "protein" },
+  { "name": "Pork loin", "section": "protein" },
+  { "name": "Seasonal greens", "section": "greens" },
+  { "name": "Beetroot", "section": "vegetables" },
+  { "name": "Carrot", "section": "vegetables" },
+  { "name": "Cabbage", "section": "vegetables" },
+  { "name": "Tomato", "section": "vegetables" },
+  { "name": "Onion", "section": "vegetables" },
+  { "name": "Garlic", "section": "vegetables" },
+  { "name": "Potato", "section": "vegetables" }
+]

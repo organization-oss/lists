@@ -1,8 +1,18 @@
 # Data
 
-The source of truth is `data/lists/YYYY-MM-DD.json` in this repository. The
-build reads the newest file, copies it to `dist/data/lists.json`, and renders
-`dist/index.html`.
+Source data lives under `data/`:
 
-There is no runtime CORS call and no external data checkout. Schema work that is
-not specific to this application belongs to `gardusi-gustavo/json`.
+- `playlists/*.json` — direct arrays for movies, series, podcasts; Markdown-table
+  blocks for music, games, audiobooks, sounds. The build normalizes the Markdown
+  tables into row objects and keeps the source Markdown as `_detail`.
+- `bookmarks/*.json` — browser bookmark export, flattened to title, folder, URL,
+  and date added.
+- `consumables/*.json` — grocery, pantry, household, pharmacy item lists.
+- `tasks/tasks.json` — public recurring routine definitions.
+- `taxonomy.json`, `schema/` — playlist taxonomy and schemas.
+
+`scripts/build.py` writes `dist/data/lists.json` and copies `src/frontend/` into
+`dist/`. The site is static; runtime data comes only from `data/lists.json` and
+the public GitHub issues endpoint for the issues page.
+
+Private media/records, private wiki issues, and credentials never belong here.
