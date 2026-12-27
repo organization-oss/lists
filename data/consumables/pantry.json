@@ -1,0 +1,14 @@
+[
+  { "name": "Rice", "section": "grains" },
+  { "name": "Black beans", "section": "grains" },
+  { "name": "Pasta", "section": "grains" },
+  { "name": "Tomato sauce", "section": "canned" },
+  { "name": "Sunflower seeds", "section": "seeds" },
+  { "name": "Brazil nuts", "section": "seeds" },
+  { "name": "Salt", "section": "spices" },
+  { "name": "Black pepper", "section": "spices" },
+  { "name": "Turmeric", "section": "spices" },
+  { "name": "Smoked paprika", "section": "spices" },
+  { "name": "Garlic powder", "section": "spices" },
+  { "name": "Chimichurri", "section": "spices" }
+]

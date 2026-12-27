@@ -1,0 +1,272 @@
+{
+  "schema-version": 2,
+  "facets": {
+    "environment": {
+      "question": "Where does most of the runtime happen?",
+      "required": true
+    },
+    "pursuit": {
+      "question": "What are they trying to achieve?",
+      "required": true
+    },
+    "method": {
+      "question": "How do they pursue or resist it?",
+      "required": true
+    },
+    "tone": {
+      "question": "How does it feel?",
+      "required": true
+    },
+    "medium": {
+      "question": "What is it made of?",
+      "required": false
+    }
+  },
+  "core-rule": [
+    "1. Q4 transformation, when it names a domain",
+    "2. Q3 obsession, when it names a domain",
+    "3. Q9 final scene, when it names a domain",
+    "4. Q1 setting, only when the place is the subject",
+    "never Q5 goal"
+  ],
+  "domains": {
+    "action": {
+      "definition": "kinetic physical conflict: chases, fights, stunts",
+      "facets": [
+        "tone"
+      ],
+      "core-candidate": false
+    },
+    "ambient": {
+      "definition": "background video or soundscape; no narrative",
+      "facets": [
+        "medium"
+      ],
+      "core-candidate": true
+    },
+    "animation": {
+      "definition": "animated medium",
+      "facets": [
+        "medium"
+      ],
+      "core-candidate": true
+    },
+    "art": {
+      "definition": "visual craft and design practice",
+      "facets": [
+        "environment"
+      ],
+      "core-candidate": true
+    },
+    "business": {
+      "definition": "building, owning, or scaling an enterprise",
+      "facets": [
+        "pursuit"
+      ],
+      "core-candidate": true
+    },
+    "cartel": {
+      "definition": "the drug trade and its organizations",
+      "facets": [
+        "environment"
+      ],
+      "core-candidate": true
+    },
+    "comedy": {
+      "definition": "comic tone",
+      "facets": [
+        "tone"
+      ],
+      "core-candidate": false
+    },
+    "competition": {
+      "definition": "contests, rankings, and the will to win",
+      "facets": [
+        "pursuit"
+      ],
+      "core-candidate": true
+    },
+    "crime": {
+      "definition": "criminal work and its consequences",
+      "facets": [
+        "method"
+      ],
+      "core-candidate": true
+    },
+    "discipline": {
+      "definition": "routine, training, self-command",
+      "facets": [
+        "method"
+      ],
+      "core-candidate": true
+    },
+    "drama": {
+      "definition": "serious tone",
+      "facets": [
+        "tone"
+      ],
+      "core-candidate": false
+    },
+    "escaping": {
+      "definition": "finding a flaw in a confinement and getting out",
+      "facets": [
+        "pursuit"
+      ],
+      "core-candidate": true
+    },
+    "fantasy": {
+      "definition": "invented worlds and magic",
+      "facets": [
+        "tone"
+      ],
+      "core-candidate": true
+    },
+    "finance": {
+      "definition": "markets, money, and risk",
+      "facets": [
+        "environment"
+      ],
+      "core-candidate": true
+    },
+    "genius": {
+      "definition": "exceptional ability and its cost",
+      "facets": [
+        "tone"
+      ],
+      "core-candidate": false
+    },
+    "gaming": {
+      "definition": "video game industry, culture, and competition",
+      "facets": [
+        "environment"
+      ],
+      "core-candidate": true
+    },
+    "heist": {
+      "definition": "planning and executing a theft",
+      "facets": [
+        "pursuit"
+      ],
+      "core-candidate": true
+    },
+    "jail": {
+      "definition": "life inside a prison or cell",
+      "facets": [
+        "environment"
+      ],
+      "core-candidate": true
+    },
+    "kitchen": {
+      "definition": "restaurant service and its operations",
+      "facets": [
+        "environment"
+      ],
+      "core-candidate": true
+    },
+    "law": {
+      "definition": "lawyers, courts, and legal strategy",
+      "facets": [
+        "environment"
+      ],
+      "core-candidate": true
+    },
+    "music": {
+      "definition": "musical performance and craft",
+      "facets": [
+        "environment"
+      ],
+      "core-candidate": true
+    },
+    "puzzle": {
+      "definition": "solving an abstract problem or mystery",
+      "facets": [
+        "pursuit"
+      ],
+      "core-candidate": true
+    },
+    "rabbit-hole": {
+      "definition": "a reality that turns out to be constructed",
+      "facets": [
+        "tone"
+      ],
+      "core-candidate": false
+    },
+    "rehab": {
+      "definition": "a program or confinement aimed at behavior change",
+      "facets": [
+        "method"
+      ],
+      "core-candidate": true
+    },
+    "revenge": {
+      "definition": "retribution as the engine",
+      "facets": [
+        "pursuit"
+      ],
+      "core-candidate": true
+    },
+    "sci-fi": {
+      "definition": "speculative technology or future",
+      "facets": [
+        "tone"
+      ],
+      "core-candidate": false
+    },
+    "serial-killer": {
+      "definition": "predatory violence as the subject",
+      "facets": [
+        "tone"
+      ],
+      "core-candidate": false
+    },
+    "spiritism": {
+      "definition": "possession, hauntings, and the supernatural",
+      "facets": [
+        "tone"
+      ],
+      "core-candidate": true
+    },
+    "sports": {
+      "definition": "athletic competition and training",
+      "facets": [
+        "environment"
+      ],
+      "core-candidate": true
+    },
+    "superhero": {
+      "definition": "superpowered heroics",
+      "facets": [
+        "tone"
+      ],
+      "core-candidate": true
+    },
+    "tech": {
+      "definition": "engineering, software, and machines",
+      "facets": [
+        "environment"
+      ],
+      "core-candidate": true
+    },
+    "time-travel": {
+      "definition": "movement through time as the mechanism",
+      "facets": [
+        "tone"
+      ],
+      "core-candidate": true
+    },
+    "torture": {
+      "definition": "inflicted suffering as the subject",
+      "facets": [
+        "method"
+      ],
+      "core-candidate": true
+    },
+    "underworld": {
+      "definition": "organized crime and criminal power",
+      "facets": [
+        "environment"
+      ],
+      "core-candidate": true
+    }
+  }
+}

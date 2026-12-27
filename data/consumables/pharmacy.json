@@ -1,0 +1,9 @@
+[
+  { "name": "Lavitan A-Z Homem", "section": "supplements" },
+  { "name": "Lavitan Ômega 3", "section": "supplements" },
+  { "name": "Lavitan Cálcio + D3", "section": "supplements" },
+  { "name": "Eye drops", "section": "regulars" },
+  { "name": "Inhaler solution", "section": "regulars" },
+  { "name": "Anti-allergic", "section": "on-call" },
+  { "name": "Anti-inflammatory", "section": "on-call" }
+]
