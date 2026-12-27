@@ -11,5 +11,5 @@ detail drawer showing all fields plus preserved Markdown notes.
   check-off state in localStorage, and clear-checks action.
 - **Tasks** — routine cards filtered by cadence (all, daily/frequent, weekly,
   monthly, quarterly). Last-done and next-due tracking will come from
-  `database-api` later.
+  `api` later.
 - **Issues** — public backlog loaded from the GitHub issues API.
